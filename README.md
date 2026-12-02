@@ -1,4 +1,5 @@
 # Chess Coach
+![logo](assets/icon-192.png)
 
 Play Stockfish bots in the browser and get coached on your own moves: move reviews, two-step advice,
 a chat with the coach, a game summary, a progress profile, puzzle training, and a full review of the
