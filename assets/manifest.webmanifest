@@ -1,0 +1,16 @@
+{
+  "name": "Chess Coach",
+  "short_name": "Chess Coach",
+  "description": "Play chess bots, review your games and train with a coach.",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#302e2b",
+  "theme_color": "#5a9a32",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

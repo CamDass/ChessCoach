@@ -1,0 +1,7 @@
+node_modules/
+engine-native/
+engine-src/
+data-src/
+*.log
+.claude/
+.env

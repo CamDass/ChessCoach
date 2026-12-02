@@ -1,0 +1,48 @@
+{
+  "loader": "stockfish-19-single.js",
+  "wasm": "stockfish-19-single.wasm",
+  "size": 99169054,
+  "sha256": "991bede2f253ebb08ff01fcc48270f4b9c8e66b12d5bd5f8d6f52eb3e3b3a740",
+  "chunks": [
+    {
+      "file": "stockfish-19-single.part-00.wasm",
+      "size": 12396132,
+      "sha256": "7afed7f2db141951f3648ecd603e3ec0fdac782d66fc0f8af16f38be07333e7d"
+    },
+    {
+      "file": "stockfish-19-single.part-01.wasm",
+      "size": 12396132,
+      "sha256": "639d9c68f223c42ee64de7078ad069e2a88fc08abe1fd0e6ac52f34de04f0b3d"
+    },
+    {
+      "file": "stockfish-19-single.part-02.wasm",
+      "size": 12396132,
+      "sha256": "260804b04943f4daccf02e5193a6a2e7d879f2b38892abc86cad24238e5dce23"
+    },
+    {
+      "file": "stockfish-19-single.part-03.wasm",
+      "size": 12396132,
+      "sha256": "e4149c768591335de11aa2e01a2d803fd1982208b931ee97e499f52d0c70faf7"
+    },
+    {
+      "file": "stockfish-19-single.part-04.wasm",
+      "size": 12396132,
+      "sha256": "278d664cb4b605f998436743b936fc42bd4a34a45e0f432a66bd433fb231e6e6"
+    },
+    {
+      "file": "stockfish-19-single.part-05.wasm",
+      "size": 12396132,
+      "sha256": "3a9d902b6c48da1978499462420e5c2e9835392ee2b138a43978f81c977262a2"
+    },
+    {
+      "file": "stockfish-19-single.part-06.wasm",
+      "size": 12396132,
+      "sha256": "8d4090700ed94f9a64c7530546d3a1d8c0b2a4f48335ae59d4719700277da0ab"
+    },
+    {
+      "file": "stockfish-19-single.part-07.wasm",
+      "size": 12396130,
+      "sha256": "e1c120204e9c44c04c89629c12e0820f4a0b867fba1c7164065032ecea8f8cb9"
+    }
+  ]
+}

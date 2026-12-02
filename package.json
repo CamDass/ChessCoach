@@ -1,0 +1,11 @@
+{
+  "name": "chess-coach",
+  "license": "GPL-3.0-or-later",
+  "author": "Camille Dassonneville (https://camille.dassonneville.fr)",
+  "repository": "github:CamDass/chess-coach",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/"
+  }
+}
